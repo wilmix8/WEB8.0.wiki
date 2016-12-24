@@ -33,6 +33,8 @@ which  is   not understood  by hackers.
 JAVA7.0  loads    .dll in   memory  to create  a  Prototype  software. 
 
 WEBJ  <filename.java> => will  also   create  .exe  prototype software.
+
+which  jdk1.8  or any  java compiler  cannot  do.
     
 SYNTAX-1:
 =======
