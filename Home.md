@@ -2,7 +2,7 @@ Welcome to the JAVA7.0 wiki!
 ============================
 
 
-JAVA7.0 is   invented by  wilmix jemin  j  at  year  2013 in  java  and  C#.
+JAVA7.0 is   invented by  wilmix jemin  j  at  year  2013 in  java  and  JDollar(J$) P.L.
 
 
 
@@ -19,6 +19,8 @@ the source  code  can  be  easily  taken  by JAD.
 b)  C#  (.exe  or  .dll)  source code can  also  be  taken  using  code  reflector.
 
 That's  why   JAVA7.0  is  focused.
+
+so   C#  also   fails  in  Code   security.
 
 JAVA7.0 is a  OAK  jAVA  for creating  datastructures  
 
