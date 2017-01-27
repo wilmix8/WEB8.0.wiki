@@ -348,6 +348,11 @@ i) JAVA7.0 is  used   with  Spring,struts,hibernate,etc
 and  JDollar,CWEB  section, C#, and  with  all  writ  Programming langauges.
 
 
+ABOUT  JAVA7.0  modules
+=======================
+
+IMF  Framework   is   another module  of  JAVA7.0.
+
 
 
 [Project  Period : 2005  to  2016]
