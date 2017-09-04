@@ -5,6 +5,11 @@ Welcome to the JAVA7.0 wiki!
 JAVA7.0 is   invented by  wilmix jemin  j  at  year  2013 in  java  and modified  in  JDollar(J$) P.L in year  2016.
 
 
+Note: The  Meaning  of  OAKJAVA7 or  JAVA7.0   is  OAK +  Jemin  Advanced Virtual Machine
+
+
+OAK  gives   the  meaning  Beginning. 
+
 
 
 
