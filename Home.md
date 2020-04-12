@@ -45,7 +45,7 @@ c) WEBJ  <filename.java> => will  also   create  .exe  prototype software
 
 which  jdk1.8  or any  java compiler  cannot  do.
 
-JAVA7.0 is  mostly  constructed  using  JDollar  than  JAVA.
+JAVA7.0 is  mostly  constructed  using  DOTWEB3.0  than  JAVA.
 
 so JAVA  is  the  secondary parent for JAVA7.0.
     
@@ -356,8 +356,9 @@ ABOUT  JAVA7.0  modules
 
 IMF  Framework   is   another module  of  JAVA7.0.
 
-Note: https://sites.google.com/site/java7oakjava/java7-oakjava-tutorial
------
+
+OAKJAVA7(JAVA7.0)  Tutorial website  is: https://sites.google.com/site/oakjava7programminglanguage/
+---------------------------------------
 
 [Project  Period : 2005  to  2016]
 
