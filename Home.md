@@ -362,6 +362,22 @@ Note: https://sites.google.com/site/java7oakjava/java7-oakjava-tutorial
 [Project  Period : 2005  to  2016]
 
 
+ABOUT  JAVA7.0  modules
+===========================
 
-Note: here only Jdk1.8 or Jdk1.7 or Jdk1.9 tools  is not  used.but  here only  JAVA7(OAKJAVA) Programming language is  focused.
+Note: IMF Framework  is  a another  module  for JAVA7.0.
+
+Note:
+======
+OAKJAVA8(JAVA8.0) Programming language  is  part  of  JAVA7.0  Programming Language
+
+which  is  focused  for  mobile  web application.
+
+
+ie) OAKJAVA7(JAVA7.0) P.L consists  of  two  sections
+
+they   are    a)OAKJAVA7(JAVA7.0) p.L  b) OAKJAVA8(JAVA8.0) p.L
+
+
+Note: here  Jdk1.8 or Jdk1.7 or Jdk1.9 tools  is not  used.but  here only  JAVA7(OAKJAVA) Programming language is  focused.
 
