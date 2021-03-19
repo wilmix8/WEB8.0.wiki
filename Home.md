@@ -388,12 +388,16 @@ f)  JAVA7.0  also  includes   C#  oops concepts.
 g) JAVA7.0  also   follows   attractive  syntax.
 
 
-h) Since  it  pocessed  100% oops  concepts  it is  ranked  as   NO:5 
+h) Since  it  has  100% oops  concepts and it is  ranked  as  World NO:1 
 
 Top  quality  software  according  to  wilmixsolomonresearch lab.
 
-
 i) JAVA7.0 is used with JDollar,CWEB section, C#, and with all writ Programming languages.
+
+j) One  extension ie) filename.java7 with  2 programs  syntax.
+
+k) OakJava7 itself most suitable  for machine learning
+since  it  follows optimized java7.0 code..
 
 
 ABOUT  JAVA7.0  modules
