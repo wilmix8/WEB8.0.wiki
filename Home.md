@@ -6,12 +6,57 @@ JAVA7.0 is   invented by  wilmix jemin  j  at  year  2013 in  java  and modified
 
 
 Note: The  Meaning  of  OAKJAVA7 or  JAVA7.0   is  OAK +  Jemin  Advanced Virtual Machine
-
-
 OAK  gives   the  meaning  Beginning. 
 
 
+The Major common syntax  for  oakjava7 is given below..
 
+Major Syntax-1 for Oakjava7
+===========================
+
+filename.java7
+==============
+
+<JAVA7>
+public  <CLASS>  classname
+
+{
+
+ static  void  main(String args[])
+<%
+
+<--- Logic  of  OakJava7 --->
+
+%>
+
+</JAVA7>
+
+Major Syntax-2 for Oakjava7
+========================
+
+filename.java7
+==============
+
+<JAVA>
+
+<PACK> packagename
+{
+  
+    <CLASS> classname
+   {
+
+
+      public void main()
+      {
+ 
+<--- Logic  of  OakJava7 --->
+  
+ 
+
+
+      }
+   }
+}
 
 
 DEMERITS  of JAVA and  C#
