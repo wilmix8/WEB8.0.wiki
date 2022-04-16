@@ -11,9 +11,9 @@ Welcome to the JAVA7.0 wiki!
 <p>Note: The&nbsp; Meaning&nbsp; of&nbsp; OAKJAVA7 or&nbsp; JAVA7.0&nbsp;&nbsp; is&nbsp; OAK +&nbsp; Jemin&nbsp; Advanced Virtual Machine</p>
 <p>OAK&nbsp; gives&nbsp;&nbsp; the&nbsp; meaning&nbsp; Beginning.</p>
 <p>&nbsp;</p><p>&nbsp;</p><br>
-Mostly OakJava7 programs  are compiled and  run at OakJava7 Shell.<br>
+Mostly OakJava7 programs  are compiled and  run at OakJava7 Shell which is  given below .. <br><br>
+<img src="https://user-images.githubusercontent.com/20942129/163682392-8c93d23f-3241-4f96-ae51-23ea94522c1b.PNG" alt="OakJava7Shell" width="500" height="333">
 <br>
-<p>&nbsp;</p><p>&nbsp;</p>
 <p>&nbsp;</p>
 <p>The Major common syntax&nbsp; for&nbsp; oakjava7 is given below..</p>
 <p>&nbsp;</p>
