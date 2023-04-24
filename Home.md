@@ -424,7 +424,7 @@ Mostly OakJava7 programs  are compiled and  run at OakJava7 Shell which is  give
 <p>&nbsp;</p>
 <p>Java&nbsp; and C#&nbsp; professionals can&nbsp; easily&nbsp; focus.</p>
 <p>&nbsp;</p>
-<p>o)&nbsp; JAVA7.0&nbsp; is&nbsp; focused on MachineLearning,Datascience and&nbsp; Remotewebapplication ,etc.</p>
+<p>o)&nbsp; JAVA7.0&nbsp; is&nbsp; focused on MachineLearning,Datascience and&nbsp; ,etc.</p>
 <p>&nbsp;</p>
 <p>p)&nbsp; JAVA7.0&nbsp; is&nbsp; used&nbsp; with&nbsp; WNOSQL&nbsp; Database which&nbsp; provides&nbsp; high&nbsp;&nbsp; security...</p>
 <p>&nbsp;</p>
