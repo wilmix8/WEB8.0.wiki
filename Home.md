@@ -6,11 +6,8 @@ Welcome to the JAVA7.0 wiki!
 
 ===================
 
- 
-
 
 OAKJAVA7(JAVA7.0) is   invented by  wilmix jemin  j  at  year  2013 in  java  and modified  in  DOTWEB3.0 P.L in year  2016.
-
  
 
 Note: The  Meaning  of  OAKJAVA7 or  JAVA7.0   is  OAK +  Jemin  Advanced Virtual Machine
@@ -624,33 +621,27 @@ DEMERITS  of JAVA and  C#
 
 a) JAVA  class  file   has  many demerits  so  any thing  you create  a compiler  in  java
 
- 
-
 the source  code  can  be  easily  taken  by JAD.
 
  
 
 b)  C#  (.exe  or  .dll)  source code can  also  be  taken  using  code  reflector.
 
- 
-
 so   C#  also   fails  in  Code   security.
 
- 
-
-That's  why   JAVA7.0  is  focused.
+That's  why   JAVA7.0  came to the picture.
 
  
 
-OAKJava7(JAVA7.0) is a  OAK  java7  for creating  datastructures 
+OAKJava7(JAVA7.0) is also used  for creating  datastructures 
 
-and    compilers.
-
- 
+and    compilers. ie) It is  also used in Research side.
 
  
 
-JAVA7.0  accepts  ".java7"   filename  and  translate  to  .class file.
+ 
+
+JAVA7.0  accepts  ".java7"   filename  and  translate  to  .jclass file.
 
  
 
@@ -670,7 +661,6 @@ JAVA7.0  loads    .dll in   memory  to create  a  Prototype  software.
 
 c) javac7  <filename.java7> and  => will  also   create  .exe  prototype software
 
- 
 
 which  jdk1.8  or any  java compiler  cannot  do.
 
@@ -704,7 +694,7 @@ javac7  <filename.java7>
 
  
 
-How  to run   OAKJAVA?
+How  to run   OAKJAVA7 ?
 
  
 
@@ -720,128 +710,101 @@ javac7  <filename.web>
 
  
 
-javac7 <filename.java7> to  generate  class files and  .exe files.
+javac7 <filename.java7> to  generate  .jclass files and  .exe files.
 
  
-
- 
-
 ADVANTAGES of JAVA7.0(OAKJAVA7)
 
-===============================
-
- 
-
 a) JAVA7.0 behaves like his parent java and  Dotweb3.0
-which java fails completly in code security.
 
- 
+which java fails completly in code security. 
 
 b) JAVA7.0 supports Garbage collection and explicity memory.
 
- 
-
 c) JAVA7.0 support Multiple inheritance ,friend function, and operator overloading
-
- 
 
 and all C/C++ oops concepts.
 
- 
-
 d) JAVA7.0 also supports CDollar concepts.
 
- 
+e) JAVA7.0 also includes C# oops concepts.
 
-e) JAVA7.0 is used to create games which cannot be achieved in cdollar and gdollar.
+f) JAVA7.0 also follows attractive syntax.
 
- 
+g)  OakJava7(JAVA7.0)   provides  High  Security when compared to all the  programming  languages.
 
-f) JAVA7.0 also includes C# oops concepts.
+h) Since it had  100% oops concepts it is ranked as Rank A' Programming language.
+Due to the  reasons  given below...
 
- 
+OakJava7  is   focused  on   creating  Prototype  software(when we  used  with Jdollar(CSHELL),used  to  create Gaming and utilities,  used  in  web application  with  java frameworks , used  with  Machine Learning, Datascience ,Single Webpage application , Remote X Application, etc  with  oakjava7 frameworks,  and  it  has  Advanced Oops. It  also  supports obfuscation, Code Security, and it  is Learnable . 
 
-g) JAVA7.0 also follows attractive syntax.
-
- 
-
-h) Since it had  100% oops concepts it is ranked as NO:1
-
- 
+Note : [ World Rank A'  means  Advanced  programming language  when  compare  to  all  the  Programming languages  and   10  times  greater  than   Web1.0 programming  language.]
 
 Top quality software according to wilmixsolomonresearch lab.
 
- 
-
 i) JAVA7.0 is used with JDollar,CWEB section, C#, and with all writ Programming languages.
-
- 
 
 j)  JAVA7.0  also  provide   Shortest  function Statements  ...
 
- 
-
 k)  JAVA7.0  is  easy   to  learn  and  focus  . ie) it  is  Learnable  Programming Language...
-
- 
 
 l)  JAVA7.0   also  had  his   own  shell  prompt  known  as  Java7Shell...
 
- 
-
 you  can  execute and  run  Java7.0 Programs...
-
- 
 
 m)  Java7.0  also   focus  on Code  Security.
 
- 
-
 n)  Java7.0  is  an interactive  Programming Language..
 
- 
+ie)  It  is  used   with  Java  ,  C#  And  other  writ  Programming Languages .. 
 
-ie)  It  is  used   with  Java  ,  C#  And  other  writ  Programming Languages ..
+Java  and C#  professionals can  easily  focus. 
 
- 
-
-Java  and C#  professionals can  easily  focus.
-
- 
-
-o)  JAVA7.0  is  focused on MachineLearning,Datascience and  etc.
-
- 
+o)  JAVA7.0  is  focused on MachineLearning,Datascience  ,etc.
 
 p)  JAVA7.0  is  used  with  WNOSQL  Database which  provides  high   security...
 
- 
-
 q)  JAVA7.0  is used  with  WXML  which  is  very  easy   to  create   Forms ,Reports,etc.It avoids
 
- 
-
-typing  html  everytime. 
-
- 
+typing  html  everytime.  
 
 r) JAVA7.0  also   supports   100%  OOPS  concept. So  it  is called as  a  Pure OOPS  Programming Language.
 
- 
-
 s)  We  can   convert   Java program  to  Oakjava7  Program  by   using  command  ConvertToJava7.
-
- 
 
 t)  OakJava7   Intermediate Program    is  used   to  test  the  OakJava7  Program  , when  user
 
- 
-
-done  mistake  in OakJava7 Programming.
-
- 
+done  mistake  in OakJava7 Programming. 
 
 u) OakJava7    is  designed   in such  a  way   that  Java  Programmers  can   easily   follow it.
+
+v)  OakJava7  is  best  in security  side. eg)   when  we use  Machine learning or web application, it  is best  in security side.
+
+w)  OakJava7   will  work  in  Linux  platform like  ubuntu, etc. So write once  and  run any where.
+
+x)  ScrollServer  can  be used  with  Java Frameworks like  Hibernate,  Mybatics, Java Spring,EJB.
+We can use this for constructing web application. but Oakjava7 cannot be used with
+java Frameworks  like  Hibernate,  Mybatics, Java Spring,EJB. Because Oakjava7 and java/j2ee
+are invented in different programming Languages.
+eg) Oakjava7 is implemented by Wilmix Jemin j in DOTWEB P.L and Jdk1.6. But 
+Java/J2ee  is  implemented by James Gosling in Oak P.L.
+Dotweb P.L is used for compiler construction.
+
+so  we   can  call  OakJava7  as an  interactive  programming Language
+when we used with scrollserver.
+
+y) OakJava7  is  Good  for  the  Interviewer  to  select  a  rightful candidate.
+
+Z)  To Write  OakJava7  program for  any task it will take  only few  minutes  or
+
+if  it is  a miniproject  we  can  finish  the  mini project  with in 1 hour.
+
+Thus  OakJava7  Programming Language is very  easy, it  saves  time and  cost. So it  is a user friendly  Programming Language.
+
+AA)  OakJava7  Programming Language also compile and  run  the  file  like .web
+
+and .java7   at the same time  using   javap7.exe. 
+ 
 
  
 
@@ -854,7 +817,7 @@ Note: Here only  OAKJAVA7(JAVA7.0) Programming language is  focused.
  
 
 ABOUT JAVA7.0 Modules
-
+======================
 
 a)IMF  Framework   is   another module  of  JAVA7.0.
 
@@ -873,8 +836,161 @@ OAKJAVA8(JAVA8.0) Tutorial website is: For Oakjava8 - Mobile type applications s
 
  
 https://sites.google.com/site/oakjava8programminglanguage
- 
 
-[Project  Period : 2005  to  2016,2013,2021,2022]
-<br>
+
+ Oakjava7 Introduction with machine learning syntax with user friendly
+======================================================================
+framework  OJ7UA (Oakjava7 userfriendly Application)
+=====================================================
+Syntax for OakJava7 Machine Learning program
+============================================
+
+
+<filename>.oj7ua
+====================
+
+ <OJ7ML> // Beginning of OakJava7 ML Program
+
+
+<DESIGN  
+
+// Design is the HTML GUI or variable declarations or method declarations
+
+
+// SRC include methods declarations
+
+SRC='
+
+
+// Method declarations
+
+
+public static void Methods1()
+
+{
+
+j7out.println("");
+
+}
+
+
+'> 
+
+
+//Close Design for GUI
+
+
+</DESIGN>	
+
+
+//Mention name of Package value in Package always mention wnosql as a default value for the Database. 
+
+
+// Mention OakJava7 library files for machine Learning  in J7Lib eg) Java7ML 
+
+
+// Mention Package as ML , Names as sampleml1 for namespace name and class name as misctype1
+
+
+// Mention Type as .exe or .dll 
+
+
+<OakJava7 Package='ML' Database='wnosql' J7Lib='{Java7ML}' Names='sampleml1,misctype1' Type='exe'  
+
+
+//Mention MAIN section for OakJava7 main program ie) public void main() can be  written as MAIN
+
+
+// Mention what are the Business logic methods inside the main program eg) Methods1(),Methods2() in the MAIN section
+
+
+ MAIN=' 
+
+
+
+// Methods call
+
+
+Methods1();
+
+Methods2();
+
+// This ( ?> ) is  equivalent to }}.Close the Main Section
+
+?>
+
+'
+
+//LOGIC sections represent Business Logic for OakJava7
+
+LOGIC=' 
+
+
+  
+
+//Business logic methods
+
+public static void Method2()
+
+
+{
+
+
+<!----- write Business Logic and  use OakJava7 Servlet ----!>
+
+
+}
+
+
+
+
+
+
+// Close the Logic section
+
+'>
+
+
+// Close  the OakJava7 program 
+
+</OakJava7>
+
+
+// End of  Oakjava7 Program
+
+</OJ7ML>
+
+
+
+
+Explanation 
+============
+
+Here when you code the Machine Learning program  using this syntax and compile it using javac7 <filename.oj7ua> , 
+
+it will automatically convert to  Oakjava7 program ie(.web) . And you will get a optimized oakjava7 (.web) code and .exe   and .ojava7 files.
+
+You can also test the  OakJava7 Machine Learning program using generated (.web) code...So when we notice that here <OJ7ML>  act like a OakJava7 user friendly framework. It act like a XML syntax with data present inside it.
+
+This  OakJava7  Machine Learning program (<OJ7ML) will automatically generate (.web). This (<OJ7ML>) 
+
+program has attractive syntax.So it is considered as a OakJava7 advanced framework or 
+
+OakJava7 Machine learning framework. It reduces the pain of writing program for (.web).
+
+And It saves time and  cost.The Full form of <OJ7ML> syntax is "OAKJAVA7MACHINELEARNING". 
+
+It is used for Dynamic Webpages construction ie) DB with GUI + Business Logic and OakJava7 Servlet.
+
+We can also generate .dll  using this syntax by using .dll value as a Type.
+
+So when you include .exe value as a Type means when you compile the oakjava7
+
+it will generate the  .exe files and  .ojava7 files.
+
+ Note: Kindly refer  Oakjava7  Google site...
+
+[Project  Period : 2005  to  2016,2013,2021,2022,2023]
+
+
 Note: This  document  is under construction
