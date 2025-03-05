@@ -1,28 +1,28 @@
-Welcome to the JAVA7.0 wiki!
+Welcome to the WEB8.0 wiki!
 ============================
 
 
-# JAVA7.0(OAKJAVA7)
+# WEB8.0(OJ7)
 
 ===================
 
 
-OAKJAVA7(JAVA7.0) is   invented by  wilmix jemin  j  at  year  2013 in  java  and modified  in  DOTWEB3.0 P.L in year  2016.
+WEB8.0(OJ7) is   invented by  wilmix jemin  j  at  year  2013 in  java  and modified  in  DOTWEB3.0 P.L in year  2016.
  
 
-Note: The  Meaning  of  OAKJAVA7 or  JAVA7.0   is  OAK +  Jemin  Advanced Virtual Machine
+Note: The  Meaning  of  OJ7 or  WEB8.0  is  OLIVE +  Jemin  Advanced Virtual Machine + 7th generation of .Web Technology.
 
-OAK  gives   the  meaning  Beginning.
-
- 
-
-The Major common syntax  for  oakjava7 is given below..
+O  gives   the  meaning  Olive trees.
 
  
 
+The Major common syntax  for  olive P.L  is given below..
+
  
 
-Major Syntax for  oakjava7 program SYNTAX-1:
+ 
+
+Major Syntax for WEB8.0 program SYNTAX-1:
 
 ============================================
 
@@ -89,11 +89,11 @@ Advanced  oakjava7 Program SYNTAX-2:
 
  
 
-Filename.oakjava7
+Filename.web8
 =================
 
 
-public  class Oakjava7Prog
+public  class Web8Prog
 
  
 
@@ -993,4 +993,8 @@ it will generate the  .exe files and  .ojava7 files.
 [Project  Period : 2005  to  2016,2013,2021,2022,2023]
 
 
-Note: This  document  is under construction
+Note: This  document  is under construction to change all the  names due to hackers /other institute / Companies oppose
+Oakjava7  and  to destroy oakjava7 ,so this name is  changed. Because they want to implement oakjava7 code 
+in their technology and  to gain the profit.  
+
+
