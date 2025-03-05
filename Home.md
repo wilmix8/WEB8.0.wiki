@@ -993,8 +993,11 @@ it will generate the  .exe files and  .ojava7 files.
 [Project  Period : 2005  to  2016,2013,2021,2022,2023]
 
 
-Note: This  document  is under construction to change all the  names due to hackers /other institute / Companies oppose
-Oakjava7  and  to destroy oakjava7 ,so this name is  changed. Because they want to implement oakjava7 code 
-in their technology and  to gain the profit.  
+Note:
+=====
 
+ This  document  is under construction to change all the  names due to hackers /other institute / Companies oppose
+Oakjava7  and  to destroy oakjava7 ,so this name is  changed. Because they want to implement oakjava7 features
+in their technology and  to gain the profit. THis copying features is  violating according to SIT rules.
+Everything is implemented but document preparation is  changed due to hackers. 
 
