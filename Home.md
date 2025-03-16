@@ -15,6 +15,7 @@ Welcome to the WEB8.0 wiki!
  But the minicompiler is created in jdk1.6. When you see MVC
  model. Here in this case ,View(frontend page) is  used by WBE8.0 professionals.
  So this minicompiler  is  called  as  OJ7 compiler.
+Hence  the  name  WEB8.0(OJ7) is formed.
 
 
  Note: 
